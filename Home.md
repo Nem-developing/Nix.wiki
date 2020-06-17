@@ -4,9 +4,10 @@
 
 ### Base de données : 
 
-Connectez-vous entant que root sur votre serveur.
+1. Connectez-vous en tant que root sur votre serveur.
 
-Tapez la commande `mysql`
+> `mysql`
+
 
 Puis : > CREATE DATABASE `MW-SRV`;
 
@@ -16,3 +17,6 @@ Et enfin : `GRANT ALL PRIVILEGES ON `MW-SRV`.* TO 'MW-SRV-USER'@'localhost';`
 
 
 
+
+***
+> 
