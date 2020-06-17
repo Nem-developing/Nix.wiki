@@ -8,7 +8,7 @@ Connectez-vous entant que root sur votre serveur.
 
 Tapez la commande `mysql`
 
-Puis : `CREATE DATABASE `MW-SRV`;`
+Puis : > CREATE DATABASE `MW-SRV`;
 
 Puis : `CREATE USER 'MW-SRV-USER'@'localhost' IDENTIFIED BY 'MW-SRV-PASSWORD';
 
