@@ -16,11 +16,6 @@
 > CREATE USER 'MW-SRV-USER'@'localhost' IDENTIFIED BY 'MW-SRV-PASSWORD';
 
 5. Donnez tout les droits sur la base de donnée "MW-SRV" à l'utilisateur précédemment créé.
-> GRANT ALL PRIVILEGES ON \`MW-SRV\`.* TO 'MW-SRV-USER'@'localhost';
-  
-  
-  
-  
-  
+> GRANT ALL PRIVILEGES ON \`MW-SRV\`.* TO 'MW-SRV-USER'@'localhost';  
 
 ***
