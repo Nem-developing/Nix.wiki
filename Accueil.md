@@ -9,7 +9,7 @@
 > mysql
 
 3. Créez une nouvelle base de donnée
-> CREATE DATABASE `MW-SRV`;
+> CREATE DATABASE \`MW-SRV\`;
 
 4. Créer un nouvel utilisateur & mettez-lui un mot de passe sécurisé.
 > CREATE USER 'MW-SRV-USER'@'localhost' IDENTIFIED BY 'MW-SRV-PASSWORD';
