@@ -31,7 +31,7 @@
 
 ### Base de données : 
 
-1. Connectez-vous en tant que root sur votre serveur.
+1. Connectez-vous en tant que root sur votre serveur.  
 
 2. Accédez à mysql ou mariadb
 > mysql
@@ -44,6 +44,30 @@
 
 5. Donnez tout les droits sur la base de donnée "MW-SRV" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`MW-SRV\`.* TO 'MW-SRV-USER'@'localhost';  
+
+***
+
+### Créer un utilisateur pour apache : 
+
+Nous n'utiliserons pas l'utilisateur par défaut d'apache, pour des raisons de permissions, nous allons créer un nouvel utilisateur. 
+
+1. Création d'un nouvel utilisateur  
+> adduser mwsrv-user
+
+Vous allez devoir spécifier un mot de passe et, s'il vous plais, veuillez en choisir un sécurisé. J'en profite pour prôner le logiciel KeePass qui peut vous être très utile.
+--> 10 Caractères au minimum avec lettres spéciales : "+=})@^ç etc..."
+
+***
+
+### Affecter l'utilisateur à apache : 
+
+Pour éviter de se tromper, voici deux commandes permettant de modifier un fichier de configuration d'apache.  
+
+1. Modifier le RUN_USER
+> sudo sed -i "s/export APACHE_RUN_USER=www-data/export APACHE_RUN_USER=mwsrv-user/g" /etc/apache2/envvars
+
+2. Modifier le RUN_GROUP
+> sed -i "s/export APACHE_RUN_GROUP=www-data/export APACHE_RUN_USER=mwsrv-user/g" /etc/apache2/envvars  
 
 ***
 
