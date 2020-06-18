@@ -5,8 +5,8 @@
 ### Serveur Web : 
 
 1. Mettez à jour votre machine
-> sudo apt-get update
-> sudo apt-get upgrade
+> sudo apt-get update   
+> sudo apt-get upgrade  
 
 2. Installez votre serveur LAMP  
 > sudo apt-get install apache2 php libapache2-mod-php mariadb-server php-mysql
