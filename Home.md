@@ -85,6 +85,13 @@ Après :
 3. Redémarrage d'Apache  
 > service apache2 restart  
   
-_Aucune erreur ne s'affiche ? **Bravo !** Vous avez correctement suivi les instructions !_
-***
+_Aucune erreur ne s'affiche ? **Bravo !** Vous avez correctement suivi les instructions !_  
 
+***  
+  
+### Installation de Java  
+
+La nécessite de Java est plus qu'évidente ! Nous allons donc l'installer via la commande suivante :  
+> sudo apt install default-jre
+
+**Bravo ! Vous avez fini l'installation ! **
