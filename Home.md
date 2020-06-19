@@ -70,5 +70,7 @@ Nous allons installer un paquet qui nous permettra de modifier un fichier de con
 --> Pour cette étapes, faites TRES attention, nous allons modifier un fichier qui est très sensible. A la moindre erreur, vous pouvez réinitialiser Apache.
 
 > sudo nano /etc/apache2/envvars
+
+**Dans ce fichier vous n'avez qu'à changer deux paramètres.**
 ***
 
