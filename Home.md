@@ -81,6 +81,10 @@ Avant :
 Après :  
 > export APACHE_RUN_USER=mwsrv-user  
 > export APACHE_RUN_GROUP=mwsrv-user  
+
+3. Redémarrage d'Apache  
+> service apache2 restart  
   
+_Aucune erreur ne s'affiche ? **Bravo !** Vous avez correctement suivi les instructions !_
 ***
 
