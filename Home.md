@@ -55,6 +55,7 @@ Nous n'utiliserons pas l'utilisateur par défaut d'apache, pour des raisons de p
 > adduser mwsrv-user
 
 Vous allez devoir spécifier un mot de passe et, s'il vous plais, veuillez en choisir un sécurisé. J'en profite pour prôner le logiciel KeePass qui peut vous être très utile.  
+  
 --> 10 Caractères au minimum avec lettres spéciales : "+=})@^ç etc..."
 
 ***
@@ -71,6 +72,15 @@ Nous allons installer un paquet qui nous permettra de modifier un fichier de con
 
 > sudo nano /etc/apache2/envvars
 
-**Dans ce fichier vous n'avez qu'à changer deux paramètres.**
+**Dans ce fichier vous n'avez qu'à changer deux paramètres.**  
+
+Avant : 
+> export APACHE_RUN_USER=www-data  
+> export APACHE_RUN_GROUP=www-data  
+
+Après :  
+> export APACHE_RUN_USER=mwsrv-user  
+> export APACHE_RUN_GROUP=mwsrv-user  
+  
 ***
 
