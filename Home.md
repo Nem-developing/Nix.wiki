@@ -54,20 +54,20 @@ Nous n'utiliserons pas l'utilisateur par défaut d'apache, pour des raisons de p
 1. Création d'un nouvel utilisateur  
 > adduser mwsrv-user
 
-Vous allez devoir spécifier un mot de passe et, s'il vous plais, veuillez en choisir un sécurisé. J'en profite pour prôner le logiciel KeePass qui peut vous être très utile.
+Vous allez devoir spécifier un mot de passe et, s'il vous plais, veuillez en choisir un sécurisé. J'en profite pour prôner le logiciel KeePass qui peut vous être très utile.  
 --> 10 Caractères au minimum avec lettres spéciales : "+=})@^ç etc..."
 
 ***
 
 ### Affecter l'utilisateur à apache : 
 
-Pour éviter de se tromper, voici deux commandes permettant de modifier un fichier de configuration d'apache.  
+Nous allons installer un paquet qui nous permettra de modifier un fichier de configuration d'apache.
 
-1. Modifier le RUN_USER
-> sudo sed -i "s/export APACHE_RUN_USER=www-data/export APACHE_RUN_USER=mwsrv-user/g" /etc/apache2/envvars
+1. Téléchargement du paquet   
+> sudo apt-get install nano  
 
-2. Modifier le RUN_GROUP
-> sed -i "s/export APACHE_RUN_GROUP=www-data/export APACHE_RUN_USER=mwsrv-user/g" /etc/apache2/envvars  
+2. Modification du fichier de configuration
+Pour cette étapes, faites TRES attention, nous allons modifier un fichier qui est très sensible. A la moindre erreur, vous pouvez réinitialiser Apache.
 
 ***
 
