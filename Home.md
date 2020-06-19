@@ -66,8 +66,9 @@ Nous allons installer un paquet qui nous permettra de modifier un fichier de con
 1. Téléchargement du paquet   
 > sudo apt-get install nano  
 
-2. Modification du fichier de configuration
-Pour cette étapes, faites TRES attention, nous allons modifier un fichier qui est très sensible. A la moindre erreur, vous pouvez réinitialiser Apache.
+2. Modification du fichier de configuration  
+--> Pour cette étapes, faites TRES attention, nous allons modifier un fichier qui est très sensible. A la moindre erreur, vous pouvez réinitialiser Apache.
 
+> sudo nano /etc/apache2/envvars
 ***
 
