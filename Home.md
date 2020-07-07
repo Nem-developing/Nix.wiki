@@ -45,6 +45,7 @@
 5. Donnez tout les droits sur la base de donnée "Nix" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`Nix\`.* TO 'Nix-USER'@'localhost';  
 
+N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
 ***
 
 ### Créer un utilisateur pour apache : 
