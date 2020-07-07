@@ -1,4 +1,4 @@
-# Bienvenue sur le minecraft-web-srv wiki !  
+# Bienvenue sur le wiki de Nix !  
 
 ## Installation : 
 
@@ -16,7 +16,7 @@
 
 ***
 
-### Clonez le projet Minecraft-Web-Srv  
+### Clonez le projet Nix
 
 1. Installer Git  
 > apt-get install git  
