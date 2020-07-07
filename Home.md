@@ -94,4 +94,4 @@ _Aucune erreur ne s'affiche ? **Bravo !** Vous avez correctement suivi les instr
 La nécessite de Java est plus qu'évidente ! Nous allons donc l'installer via la commande suivante :  
 > sudo apt install default-jre
 
-**Bravo ! Vous avez fini l'installation ! **
+**Bravo ! Vous avez fini l'installation !**
