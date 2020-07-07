@@ -24,8 +24,8 @@
 2. Déplacez-vous dans les fichiers du serveur web  
 > cd /var/www/html/  
 
-3. Clonez le projet Minecraft-Web-Srv
-> git clone https://github.com/Nem-developing/minecraft-web-srv.git
+3. Clonez le projet Nix
+> git clone https://github.com/Nem-developing/Nix.git
 
 ***
 
@@ -37,13 +37,13 @@
 > mysql
 
 3. Créez une nouvelle base de donnée
-> CREATE DATABASE \`MW-SRV\`;
+> CREATE DATABASE \`Nix\`;
 
 4. Créer un nouvel utilisateur & mettez-lui un mot de passe sécurisé.
-> CREATE USER 'MW-SRV-USER'@'localhost' IDENTIFIED BY 'MW-SRV-PASSWORD';
+> CREATE USER 'Nix-USER'@'localhost' IDENTIFIED BY 'Nix-PASSWORD';
 
-5. Donnez tout les droits sur la base de donnée "MW-SRV" à l'utilisateur précédemment créé.
-> GRANT ALL PRIVILEGES ON \`MW-SRV\`.* TO 'MW-SRV-USER'@'localhost';  
+5. Donnez tout les droits sur la base de donnée "Nix" à l'utilisateur précédemment créé.
+> GRANT ALL PRIVILEGES ON \`Nix\`.* TO 'Nix-USER'@'localhost';  
 
 ***
 
@@ -52,7 +52,7 @@
 Nous n'utiliserons pas l'utilisateur par défaut d'apache, pour des raisons de permissions, nous allons créer un nouvel utilisateur. 
 
 1. Création d'un nouvel utilisateur  
-> adduser mwsrv-user
+> adduser nix-user
 
 Vous allez devoir spécifier un mot de passe et, s'il vous plais, veuillez en choisir un sécurisé. J'en profite pour prôner le logiciel KeePass qui peut vous être très utile.  
   
@@ -79,8 +79,8 @@ Avant :
 > export APACHE_RUN_GROUP=www-data  
 
 Après :  
-> export APACHE_RUN_USER=mwsrv-user  
-> export APACHE_RUN_GROUP=mwsrv-user  
+> export APACHE_RUN_USER=nix-user  
+> export APACHE_RUN_GROUP=nix-user  
 
 3. Redémarrage d'Apache  
 > service apache2 restart  
