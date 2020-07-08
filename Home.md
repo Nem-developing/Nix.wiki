@@ -92,7 +92,7 @@ _Aucune erreur ne s'affiche ? **Bravo !** Vous avez correctement suivi les instr
   
 ### Installation de Java  
 
-La nécessite de Java est plus qu'évidente ! Nous allons donc l'installer via la commande suivante :  
+La nécessité de Java est plus qu'évidente ! Nous allons donc l'installer via la commande suivante :  
 > sudo apt install default-jre
 
 **Bravo ! Vous avez fini l'installation !**
